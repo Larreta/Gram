@@ -1,0 +1,6 @@
+Mantén index.html, style.css y script.js juntos en la misma carpeta.
+Abre index.html en tu navegador.
+Para GitHub Pages, sube los tres archivos a la raíz del repositorio gram.
+Reemplaza el index.html anterior con el de este paquete.
+No subas el ZIP: extrae su contenido primero.
+JavaScript (script.js) controla las animaciones; Java es otro lenguaje.
